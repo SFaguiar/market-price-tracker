@@ -1,0 +1,20 @@
+# Python (Caches e binários de execução)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Banco de Dados Local (Dados dinâmicos e privados de teste)
+data/
+*.db
+*.sqlite3
+
+# Arquivos de Configuração de IDEs e Sistema
+.env
+.idea/
+.vscode/
+.DS_Store
